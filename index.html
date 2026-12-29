@@ -73,8 +73,8 @@ body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.13;ba
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script>
 <script>
-const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
-const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";
+const SUPABASE_URL = "https://yqdkijcxywaadhlqikar.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_TIFNDVZn8HMIGMw14HKWlA_QVZbunxM";
 const configured = !SUPABASE_URL.includes("YOUR_") && !SUPABASE_ANON_KEY.includes("YOUR_");
 const db = configured ? window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY) : null;
 let currentLang="en", roster=[];
